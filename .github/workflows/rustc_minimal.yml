@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           # repository: 'bjorn3/rust'
-          repository: 'matan-h/rust_wasm_fork' # patch
+          repository: 'oligamiq/rust' # patch
           submodules: 'true'
           ref: 'compile_rustc_for_wasm17'
           path: 'rust'
