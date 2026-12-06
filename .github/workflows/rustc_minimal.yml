@@ -163,7 +163,7 @@ jobs:
       - name: copy source
         uses: actions/checkout@v4
         with:
-          repository: 'oligamiq/rust' # patch
+          repository: 'matan-h/rust' # patch
           submodules: 'true'
           ref: 'compile_rustc_for_wasm17'
           path: 'rust'
