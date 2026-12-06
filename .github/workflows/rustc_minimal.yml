@@ -114,6 +114,15 @@ jobs:
       #     cargo clean
       #     echo "rewrite done"
 
+      - name: build a non-threaded rustc for normal WASI
+        working-directory: '${{ github.workspace }}/rust'
+        shell: bash
+        run: |
+          sed -i 's/^host = \["wasm32-wasip1-threads"\]$/host = ["wasm32-wasip1"]/g' config.llvm.toml
+
+          grep -A5 '^\[build\]' config.llvm.toml
+
+
       - name: build install
         working-directory: '${{ github.workspace }}/rust'
         env:
